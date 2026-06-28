@@ -65,7 +65,7 @@ export default function LandingPage() {
       overflow: 'hidden'
     }} className="radar-grid">
       <div className="radar-sweep"></div>
-      
+
       {/* Background Matrix-like Code Streams */}
       <div style={{
         position: 'absolute',
@@ -103,7 +103,7 @@ export default function LandingPage() {
 
         {/* Panel Body */}
         <div className="panel-body" style={{ display: 'flex', flexDirection: 'column', gap: '25px', padding: '30px' }}>
-          
+
           {/* Logo & Headline */}
           <div style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', gap: '8px' }}>
             <h1 style={{
@@ -174,11 +174,13 @@ export default function LandingPage() {
           }}>
             {logs.map((log, i) => (
               <div key={i} style={{ display: 'flex', gap: '8px' }}>
-                <span style={{ opacity: 0.5 }}>[{i+1}]</span>
+                <span style={{ opacity: 0.5 }}>[{i + 1}]</span>
                 <span>{log}</span>
               </div>
             ))}
           </div>
+
+
 
           {/* Progress bar */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
