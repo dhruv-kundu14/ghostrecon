@@ -128,7 +128,7 @@ export default function LandingPage() {
           {/* Diagnostic Stats HUD Grid */}
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr)',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
             gap: '15px',
             borderTop: '1px dashed var(--color-border)',
             borderBottom: '1px dashed var(--color-border)',

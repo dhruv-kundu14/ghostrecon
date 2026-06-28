@@ -284,3 +284,89 @@ body::after {
   overflow: hidden;
   user-select: none;
 }
+
+/* Responsive Utilities */
+
+.hidden-mobile {
+  display: flex;
+}
+
+.responsive-flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  .hidden-mobile {
+    display: none !important;
+  }
+  
+  .responsive-flex-row {
+    flex-direction: column !important;
+  }
+
+  .tactical-panel {
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  /* Operations View specific */
+  .ops-layout {
+    flex-direction: column !important;
+    overflow-y: auto !important;
+  }
+  
+  .ops-sidebar {
+    width: 100% !important;
+    border-right: none !important;
+    border-bottom: 1px solid var(--color-border);
+    height: auto !important;
+    flex: none !important;
+  }
+  
+  .ops-map-container {
+    width: 100% !important;
+    min-height: 50vh !important;
+    flex: none !important;
+  }
+
+  .ops-info-panel {
+    width: 100% !important;
+    border-left: none !important;
+    border-top: 1px solid var(--color-border);
+    height: auto !important;
+    flex: none !important;
+  }
+
+  /* Header adjustments */
+  .mobile-header-hud {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+  
+  .mobile-nav-tabs {
+    width: 100%;
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+  
+  .mobile-nav-tabs button {
+    flex: 1;
+    white-space: nowrap;
+  }
+  
+  .mobile-footer {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 5px !important;
+    text-align: center;
+  }
+}

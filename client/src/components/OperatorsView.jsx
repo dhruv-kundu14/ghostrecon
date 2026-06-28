@@ -232,10 +232,10 @@ export default function OperatorsView() {
   const kiaOps = operators.filter(o => o.status === 'KIA');
 
   return (
-    <div style={{ flex: 1, display: 'grid', gridTemplateColumns: '260px 1fr 340px', height: '100%', overflow: 'hidden' }}>
+    <div className="ops-layout" style={{ flex: 1, display: 'flex', flexDirection: 'row', height: '100%', overflow: 'hidden' }}>
       
       {/* LEFT PANEL: Operator Directory */}
-      <div style={{ borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
+      <div className="ops-sidebar" style={{ width: '260px', borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
         <div className="panel-header">
           <span>OPERATOR DIRECTORY</span>
           <button className="tactical-btn" onClick={() => setIsNewOpOpen(true)} style={{ padding: '3px 8px' }}>
@@ -325,7 +325,7 @@ export default function OperatorsView() {
       </div>
 
       {/* MIDDLE PANEL: Operator dossier files */}
-      <div style={{ display: 'flex', flexDirection: 'column', background: 'rgba(10, 18, 14, 0.4)', borderRight: '1px solid var(--color-border)', overflowY: 'auto' }}>
+      <div className="ops-map-container" style={{ flex: 1, display: 'flex', flexDirection: 'column', background: 'rgba(10, 18, 14, 0.4)', borderRight: '1px solid var(--color-border)', overflowY: 'auto' }}>
         <div className="panel-header">
           <span>OPERATOR FILE</span>
         </div>
@@ -383,7 +383,7 @@ export default function OperatorsView() {
       </div>
 
       {/* RIGHT PANEL: Tactical loadout customizer */}
-      <div style={{ display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)', overflowY: 'auto' }}>
+      <div className="ops-info-panel" style={{ width: '340px', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)', overflowY: 'auto' }}>
         <div className="panel-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <span>HUD LOADOUT SYSTEM</span>
           <button className="tactical-btn primary" onClick={saveLoadout} style={{ padding: '3px 8px' }}>

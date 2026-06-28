@@ -21,7 +21,7 @@ function DashboardLayout() {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', height: '100vh', width: '100vw', overflow: 'hidden' }}>
       {/* Top HUD Bar */}
-      <header style={{
+      <header className="mobile-header-hud" style={{
         background: 'rgba(5, 10, 8, 0.95)',
         borderBottom: '1px solid var(--color-border)',
         padding: '12px 20px',
@@ -44,7 +44,7 @@ function DashboardLayout() {
         </div>
 
         {/* Navigation Tabs */}
-        <nav style={{ display: 'flex', gap: '5px' }}>
+        <nav className="mobile-nav-tabs" style={{ display: 'flex', gap: '5px' }}>
           <Link to="/dashboard" style={{ textDecoration: 'none' }}>
             <button className={`tactical-btn ${activeTab === '/dashboard' ? 'primary' : ''}`} style={{ padding: '6px 12px', fontSize: '9px' }}>
               <Compass size={11} /> OPERATIONS
@@ -63,8 +63,8 @@ function DashboardLayout() {
         </nav>
 
         {/* System telemetry */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '20px', fontSize: '10px', color: 'var(--color-muted)' }}>
-          <div className="hidden md:block">
+        <div className="hidden-mobile" style={{ display: 'flex', alignItems: 'center', gap: '20px', fontSize: '10px', color: 'var(--color-muted)' }}>
+          <div>
             SAT_LINK: <span style={{ color: 'var(--color-primary)' }}>ONLINE [USA-144]</span>
           </div>
           <div>
@@ -83,7 +83,7 @@ function DashboardLayout() {
       </main>
 
       {/* Bottom Footer Status bar */}
-      <footer style={{
+      <footer className="mobile-footer" style={{
         background: 'rgba(5, 10, 8, 0.95)',
         borderTop: '1px solid var(--color-border)',
         padding: '6px 20px',

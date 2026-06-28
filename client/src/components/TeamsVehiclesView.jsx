@@ -87,10 +87,10 @@ export default function TeamsVehiclesView() {
   };
 
   return (
-    <div style={{ flex: 1, display: 'grid', gridTemplateColumns: '1fr 340px', height: '100%', overflow: 'hidden' }}>
+    <div className="ops-layout" style={{ flex: 1, display: 'flex', flexDirection: 'row', height: '100%', overflow: 'hidden' }}>
       
       {/* LEFT AREA: Squad rosters & Deployments */}
-      <div style={{ borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', overflowY: 'auto' }}>
+      <div className="ops-map-container" style={{ flex: 1, borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', overflowY: 'auto' }}>
         <div className="panel-header">
           <span>DEPLOYED SQUADS</span>
           <button className="tactical-btn" onClick={() => setIsNewTeamOpen(true)} style={{ padding: '3px 8px' }}>
@@ -184,7 +184,7 @@ export default function TeamsVehiclesView() {
       </div>
 
       {/* RIGHT PANEL: Fleet / Vehicles registers */}
-      <div style={{ display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
+      <div className="ops-info-panel" style={{ width: '340px', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
         <div className="panel-header">
           <span>FLEET VEHICLE HUB</span>
         </div>

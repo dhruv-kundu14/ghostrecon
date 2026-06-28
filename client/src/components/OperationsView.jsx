@@ -365,10 +365,10 @@ export default function OperationsView() {
   const currentAtmosphere = weatherData[atmosphere] || weatherData.overcast;
 
   return (
-    <div style={{ flex: 1, display: 'grid', gridTemplateColumns: '300px 1fr 300px', height: '100%', overflow: 'hidden' }}>
+    <div className="ops-layout" style={{ flex: 1, display: 'flex', flexDirection: 'row', height: '100%', overflow: 'hidden' }}>
       
       {/* LEFT MODULE: Operations Logs & Creator */}
-      <div style={{ borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
+      <div className="ops-sidebar" style={{ width: '300px', borderRight: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
         
         {/* Logger header */}
         <div className="panel-header">
@@ -435,13 +435,13 @@ export default function OperationsView() {
       </div>
 
       {/* MIDDLE MODULE: Sat-Map, HUD, Actions */}
-      <div style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+      <div className="ops-map-container" style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
         
         {/* Top Control Bar */}
-        <div style={{ background: 'rgba(5, 10, 8, 0.95)', borderBottom: '1px solid var(--color-border)', padding: '10px 15px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ background: 'rgba(5, 10, 8, 0.95)', borderBottom: '1px solid var(--color-border)', padding: '10px 15px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
           
           {/* AO Selector */}
-          <div style={{ display: 'flex', gap: '8px' }}>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             <select className="tactical-select" value={selProvince} onChange={e => { setSelProvince(e.target.value); setSelectedLocation(null); }} style={{ width: '150px' }}>
               {provinces.map(p => <option key={p} value={p}>{p}</option>)}
             </select>
@@ -824,8 +824,8 @@ export default function OperationsView() {
         </div>
       </div>
 
-      {/* RIGHT MODULE: Weather & Deployment Telemetry */}
-      <div style={{ borderLeft: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
+      {/* RIGHT MODULE: Location Info & Planning */}
+      <div className="ops-info-panel" style={{ width: '300px', borderLeft: '1px solid var(--color-border)', display: 'flex', flexDirection: 'column', background: 'rgba(5, 8, 6, 0.4)' }}>
         
         <div className="panel-header">
           <span>TACTICAL SETTINGS</span>
