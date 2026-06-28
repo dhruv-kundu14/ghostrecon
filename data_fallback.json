@@ -1,0 +1,594 @@
+{
+  "operators": [
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a1",
+      "name": "John Doe",
+      "callSign": "Spectre",
+      "status": "Active",
+      "class": "Assault",
+      "rank": "SSG",
+      "bio": "Ex-Delta Force operator specializing in high-speed urban dynamic entry and close quarters combat. Holds the base record for target acquisition speeds.",
+      "loadout": {
+        "primary": {
+          "weaponType": "ASR",
+          "weapon": "M4A1",
+          "attachments": {
+            "barrel": "Standard",
+            "muzzle": "Suppressor",
+            "magazine": "Extended",
+            "scope": "EOTech",
+            "rail": "Laser Pointer",
+            "underbarrel": "Foregrip",
+            "stock": "CTR Stock"
+          }
+        },
+        "secondary": {
+          "weaponType": "SMG",
+          "weapon": "MP7",
+          "attachments": {
+            "muzzle": "Suppressor",
+            "scope": "Red Dot"
+          }
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "P226",
+          "attachments": {
+            "muzzle": "Suppressor"
+          }
+        },
+        "items": [
+          "Frag Grenade",
+          "C4 Charge",
+          "Breaching Torch"
+        ],
+        "perks": [
+          "Ballistic Resistance",
+          "Silent Steps",
+          "Fast Reload"
+        ],
+        "helmet": "FAST Bump Helmet",
+        "vest": "JPC Plate Carrier",
+        "belt": "Tactical Load Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a2",
+      "name": "Sarah Connor",
+      "callSign": "Viper",
+      "status": "Active",
+      "class": "Recon",
+      "rank": "SFC",
+      "bio": "Long-range sniper specialist with multiple successful covert penetrations. Capable of surviving in extreme environments for weeks undetected.",
+      "loadout": {
+        "primary": {
+          "weaponType": "SNR",
+          "weapon": "TAC50",
+          "attachments": {
+            "barrel": "Long Barrel",
+            "muzzle": "Muzzle Brake",
+            "magazine": "Standard",
+            "scope": "TARS101",
+            "rail": "Rangefinder",
+            "stock": "Adjustable Stock"
+          }
+        },
+        "secondary": {
+          "weaponType": "ASR",
+          "weapon": "416",
+          "attachments": {
+            "muzzle": "Suppressor",
+            "scope": "EOTech"
+          }
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "M9",
+          "attachments": {}
+        },
+        "items": [
+          "Claymore Mine",
+          "Sync Shot Drone",
+          "Camo Spray"
+        ],
+        "perks": [
+          "Long Range Focus",
+          "Thermal Masking",
+          "Sensor Jammer"
+        ],
+        "helmet": "Ghillie Hood",
+        "vest": "Ultralight Recon Vest",
+        "belt": "Sniper Utility Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a3",
+      "name": "Marcus Vance",
+      "callSign": "Goliath",
+      "status": "Active",
+      "class": "Support",
+      "rank": "MSG",
+      "bio": "Heavy weapons specialist and squad defender. Expert in laying down suppressive fire corridors and fortification breaches under pressure.",
+      "loadout": {
+        "primary": {
+          "weaponType": "LMG",
+          "weapon": "MK48",
+          "attachments": {
+            "magazine": "150-Round Belt",
+            "scope": "Elcan Spectre",
+            "underbarrel": "Bipod"
+          }
+        },
+        "secondary": {
+          "weaponType": "STG",
+          "weapon": "M4 Super 90",
+          "attachments": {
+            "barrel": "Short Barrel"
+          }
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "USP45",
+          "attachments": {}
+        },
+        "items": [
+          "Heavy Frag",
+          "Rocket Launcher",
+          "Deployable Shield"
+        ],
+        "perks": [
+          "Ballistic Armor",
+          "Explosive Shield",
+          "Ammo Scavenger"
+        ],
+        "helmet": "Heavy Ballistic Helmet",
+        "vest": "Defender Plate Carrier",
+        "belt": "Heavy Ammo Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a4",
+      "name": "Elena Rostova",
+      "callSign": "Phantom",
+      "status": "Active",
+      "class": "Recon",
+      "rank": "SGT",
+      "bio": "Electronic warfare and intelligence gatherer. Specialized in hacking security protocols, disabling radar systems, and silent infiltration.",
+      "loadout": {
+        "primary": {
+          "weaponType": "SMG",
+          "weapon": "Vector",
+          "attachments": {
+            "muzzle": "Suppressor",
+            "magazine": "Drum Mag",
+            "scope": "Red Dot",
+            "underbarrel": "Foregrip"
+          }
+        },
+        "secondary": {
+          "weaponType": "DMR",
+          "weapon": "G28",
+          "attachments": {
+            "muzzle": "Suppressor",
+            "scope": "Acog"
+          }
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "57USG",
+          "attachments": {
+            "muzzle": "Suppressor"
+          }
+        },
+        "items": [
+          "EMP Grenade",
+          "Recon Drone",
+          "Hacking Tool"
+        ],
+        "perks": [
+          "Hacker Profile",
+          "Silent Steps",
+          "Sensor Masking"
+        ],
+        "helmet": "Tactical Goggles System",
+        "vest": "JPC Plate Carrier",
+        "belt": "Infiltration Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a5",
+      "name": "David Holt",
+      "callSign": "Sentinel",
+      "status": "Active",
+      "class": "Engineer",
+      "rank": "SSG",
+      "bio": "Demolitions and field fortification engineer. Expert in defusing explosive devices, operating combat drones, and structural defense planning.",
+      "loadout": {
+        "primary": {
+          "weaponType": "ASR",
+          "weapon": "ACR",
+          "attachments": {
+            "barrel": "Standard",
+            "muzzle": "Suppressor",
+            "scope": "Red Dot",
+            "underbarrel": "Grenade Launcher"
+          }
+        },
+        "secondary": {
+          "weaponType": "STG",
+          "weapon": "SASG12",
+          "attachments": {
+            "magazine": "Drum Mag"
+          }
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "P12",
+          "attachments": {}
+        },
+        "items": [
+          "C4 Charge",
+          "Blowtorch",
+          "Combat Drone"
+        ],
+        "perks": [
+          "Explosives Expert",
+          "Vehicle Repair",
+          "Faster Deploy"
+        ],
+        "helmet": "FAST Bump Helmet",
+        "vest": "Tactical Vest V2",
+        "belt": "Engineer Kit Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a6",
+      "name": "John Miller",
+      "callSign": "Nomad",
+      "status": "Wounded",
+      "class": "Assault",
+      "rank": "SFC",
+      "bio": "Experienced fireteam leader, injured during a high-stakes capture operation in the mountains. Recovering in the base infirmary.",
+      "loadout": {
+        "primary": {
+          "weaponType": "ASR",
+          "weapon": "M4A1",
+          "attachments": {}
+        },
+        "secondary": {
+          "weaponType": "HDG",
+          "weapon": "M9",
+          "attachments": {}
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "M9",
+          "attachments": {}
+        },
+        "items": [
+          "Medkit",
+          "Smoke Grenade"
+        ],
+        "perks": [
+          "Leadership aura",
+          "Iron Will"
+        ],
+        "helmet": "FAST Bump Helmet",
+        "vest": "JPC Plate Carrier",
+        "belt": "Tactical Load Belt"
+      }
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8a7",
+      "name": "Alex Reed",
+      "callSign": "Spectre-B",
+      "status": "KIA",
+      "class": "Assault",
+      "rank": "SGT",
+      "bio": "Fallen operator, lost during Operation Dark Horizon. Highly decorated combat veteran, remembered as an elite team member.",
+      "loadout": {
+        "primary": {
+          "weaponType": "ASR",
+          "weapon": "M4A1",
+          "attachments": {}
+        },
+        "secondary": {
+          "weaponType": "HDG",
+          "weapon": "M9",
+          "attachments": {}
+        },
+        "handgun": {
+          "weaponType": "HDG",
+          "weapon": "M9",
+          "attachments": {}
+        },
+        "items": [],
+        "perks": [],
+        "helmet": "",
+        "vest": "",
+        "belt": ""
+      }
+    }
+  ],
+  "teams": [
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8b1",
+      "name": "Alpha Squad",
+      "operators": [
+        "60c72b2f9b1d8b22b8f1c8a1",
+        "60c72b2f9b1d8b22b8f1c8a2",
+        "60c72b2f9b1d8b22b8f1c8a4",
+        "60c72b2f9b1d8b22b8f1c8a3",
+        "60c72b2f9b1d8b22b8f1c8a6"
+      ],
+      "status": "Ready",
+      "AO": "Wild Coast",
+      "posture": "Stealth"
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8b2",
+      "name": "Bravo Squad",
+      "operators": [
+        "60c72b2f9b1d8b22b8f1c8a3",
+        "60c72b2f9b1d8b22b8f1c8a5"
+      ],
+      "status": "Ready",
+      "AO": "Golem Island",
+      "posture": "Balanced"
+    }
+  ],
+  "vehicles": [
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8c1",
+      "name": "Ghost APC",
+      "type": "Ground",
+      "status": "Operational",
+      "location": "Base Camp Garage"
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8c2",
+      "name": "Little Bird AH-6",
+      "type": "Air",
+      "status": "Operational",
+      "location": "Helipad Alpha"
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8c3",
+      "name": "Zodiac Tactical Rib",
+      "type": "Water",
+      "status": "Operational",
+      "location": "North Docking Bay"
+    },
+    {
+      "_id": "60c72b2f9b1d8b22b8f1c8c4",
+      "name": "Blackhawk UH-60",
+      "type": "Air",
+      "status": "Maintenance",
+      "location": "Main Hangar"
+    }
+  ],
+  "missions": [
+    {
+      "name": "OPERATION SHADOW ANVIL",
+      "status": "planning",
+      "aiGenerated": true,
+      "generator": {
+        "generationMode": "ai",
+        "selectedLocations": [
+          {
+            "name": "Cape North Lighthouse",
+            "type": "outpost",
+            "x": -8210,
+            "y": -3710,
+            "description": "Coastal observation post."
+          }
+        ],
+        "imgURL": "/img/Ghosts.png",
+        "infilMethod": "HALO",
+        "exfilMethod": "Zodiac boat"
+      },
+      "_id": "6a400c6b227305090b809c09",
+      "campaignPhases": [
+        {
+          "id": "coa_1",
+          "label": "Operation Quiet Shadow",
+          "province": "Cape North",
+          "biome": "Rain Forest",
+          "status": "active",
+          "missionTypeId": "ao_exploration",
+          "location": {
+            "name": "Cape North Lighthouse",
+            "type": "outpost",
+            "x": -8210,
+            "y": -3710,
+            "description": "Coastal observation post."
+          }
+        },
+        {
+          "id": "coa_2",
+          "label": "Operation Ground Strike",
+          "province": "Cape North",
+          "biome": "Rain Forest",
+          "status": "pending",
+          "missionTypeId": "ao_exploration",
+          "location": {
+            "name": "Cape North Lighthouse",
+            "type": "outpost",
+            "x": -8210,
+            "y": -3710,
+            "description": "Coastal observation post."
+          }
+        },
+        {
+          "id": "coa_3",
+          "label": "Operation Thunder Strike",
+          "province": "Cape North",
+          "biome": "Rain Forest",
+          "status": "pending",
+          "missionTypeId": "ao_exploration",
+          "location": {
+            "name": "Cape North Lighthouse",
+            "type": "outpost",
+            "x": -8210,
+            "y": -3710,
+            "description": "Coastal observation post."
+          }
+        }
+      ],
+      "phases": [],
+      "province": "Cape North",
+      "biome": "Rain Forest",
+      "briefingText": "MISSION INTENT: Deploy tactical operators to Cape North (Rain Forest) to conduct a AO EXPLORATION operation at location: [Cape North Lighthouse].\n\nAREA OF OPERATIONS: The target AO is situated in Cape North. Terrain characteristics conform to Rain Forest with typical tactical challenges.\n\nASSET STATUS: Elite teams are prepped. Communication links established via secure satellite.\n\nRULES OF ENGAGEMENT: Fire only when fired upon, or when high-value target (HVT) acquisition is confirmed. Collateral damage must be minimized.\n\nINFILTRATION: Low-altitude helicopter parachute drop or maritime insertion depending on selected COA.\n\nEXFILTRATION: Air transport extraction from designated LZ or water craft rendezvous.\n\nRALLY POINT: Grid Coordinate Delta-Echo-9, local high ground.\n\nENVIRONMENTAL CONDITIONS: Heavy rain limits visibility to 50m and dampens acoustic signatures, but increases risk of slip hazards.\n\nCOMMANDER'S INTENT: Secure target objective and exit the AO undetected. Avoid engaging non-essential hostile patrols.",
+      "advisory": {
+        "operationName": "OPERATION SHADOW ANVIL",
+        "objectiveMode": "ao_exploration",
+        "aoSummary": "A comprehensive sweep of the designated Rain Forest biome in the Cape North sector. Hostile presence is estimated to be moderate. Objective locations have been mapped and loaded onto terminal maps.",
+        "weatherImpact": "Simulated weather: CLOUDLESS. Ground tracking and visual recognition indices are affected accordingly. Air assets face moderate atmospheric headwinds.",
+        "recommendedCOA": "coa_1",
+        "courses": [
+          {
+            "id": "coa_1",
+            "name": "Operation Quiet Shadow",
+            "posture": "stealth",
+            "teamSize": 4,
+            "classes": [
+              "Recon",
+              "Assault",
+              "Assault",
+              "Engineer"
+            ],
+            "infiltration": {
+              "method": "HALO Parachute Drop",
+              "timing": "0200 Hours (Night Ops)",
+              "rationale": "Minimizes detection by radar and ground forces under cover of darkness."
+            },
+            "approach": {
+              "vector": "North-West Ridge",
+              "movement": "Low-profile crouch walk, maximum use of shadow and local vegetation.",
+              "oakoc": "High vegetation density offers excellent cover, but limits speed to 1.5 km/h."
+            },
+            "loadout": {
+              "primaryWeaponType": "Suppressed Submachine Guns / DMRs",
+              "camo": "CADPAT / Tigerstripe",
+              "rationale": "Suppressed weapons prevent acoustic alerts. Camo is optimized for local foliage."
+            },
+            "execution": [
+              "Infiltrate at Drop Zone Sierra.",
+              "Move along the North-West vector avoiding active radar stations.",
+              "Perform reconnaissance and tag security loops.",
+              "Execute silent takedown of sentries near target console.",
+              "Retrieve intel / secure asset.",
+              "Exfiltrate to LZ Ghost via secondary vector."
+            ],
+            "contingencies": {
+              "compromised": "Deploy smoke screens and fallback to secondary rally point.",
+              "casualty": "Apply rapid trauma packing; buddy-carry to extraction zone."
+            },
+            "exfil": {
+              "method": "Tactical Rib Boat rendezvous",
+              "rallyPoint": "Coastal Grid 42-X",
+              "rationale": "Flee via waterway to bypass inland ground blockades."
+            },
+            "tradeoffs": "High stealth and zero alarm risk, but slow execution speed and weak fire support."
+          },
+          {
+            "id": "coa_2",
+            "name": "Operation Ground Strike",
+            "posture": "balanced",
+            "teamSize": 6,
+            "classes": [
+              "Assault",
+              "Assault",
+              "Support",
+              "Recon",
+              "Engineer",
+              "Support"
+            ],
+            "infiltration": {
+              "method": "All-Terrain Ground Vehicle",
+              "timing": "0530 Hours (Dawn)",
+              "rationale": "Utilizes twilight shadows while providing rapid mobility into the outer perimeter."
+            },
+            "approach": {
+              "vector": "Main Southern Road System",
+              "movement": "High-speed vehicular dash to outer wall, followed by bounding fireteams.",
+              "oakoc": "Open road allows fast travel but exposes vectors to perimeter towers."
+            },
+            "loadout": {
+              "primaryWeaponType": "Assault Rifles / Light Machine Guns",
+              "camo": "MultiCam / Olive Drab",
+              "rationale": "Standard issue provides optimal mid-range accuracy and ammunition capacity."
+            },
+            "execution": [
+              "Drive to outer perimeter check-point.",
+              "Dismount and establish support fireteam at high ground.",
+              "Assault fireteam breaches secondary gates.",
+              "Secure objective point.",
+              "Load asset onto transport truck.",
+              "Exfiltrate via primary road grid."
+            ],
+            "contingencies": {
+              "compromised": "Call in vehicle-mounted turret support to lay suppressing fire.",
+              "casualty": "Load casualty onto transport truck immediately for field triage."
+            },
+            "exfil": {
+              "method": "Armored Transport Truck",
+              "rallyPoint": "Crossroads Delta",
+              "rationale": "Heavily armored vehicle protects team from small arms fire during exit."
+            },
+            "tradeoffs": "Good flexibility and decent firepower, but vehicle noise gives early warning to defenders."
+          },
+          {
+            "id": "coa_3",
+            "name": "Operation Thunder Strike",
+            "posture": "aggressive",
+            "teamSize": 8,
+            "classes": [
+              "Assault",
+              "Assault",
+              "Support",
+              "Support",
+              "Engineer",
+              "Engineer",
+              "Assault",
+              "Recon"
+            ],
+            "infiltration": {
+              "method": "Low-Flying Transport Helicopter",
+              "timing": "1200 Hours (Midday)",
+              "rationale": "Fast deployment directly onto target rooftops, utilizing shock and awe."
+            },
+            "approach": {
+              "vector": "Direct Overhead Descent",
+              "movement": "Fast-rope deployment from heli, dynamic breach of entryway structures.",
+              "oakoc": "Instant access to inner ring, but helicopters are highly vulnerable to RPG/SAM threats."
+            },
+            "loadout": {
+              "primaryWeaponType": "Heavy Rifles / Shotguns / Grenade Launchers",
+              "camo": "High-Impact Tactical Black Armor",
+              "rationale": "Maximum ballistic protection overrides visual concealment needs."
+            },
+            "execution": [
+              "Fast-rope onto central compound roof.",
+              "Breach ceiling skylights using explosive charges.",
+              "Establish immediate 360-degree suppressive base of fire.",
+              "Neutralize all active defenders in immediate vicinity.",
+              "Secure asset / eliminate HVT.",
+              "Signal extraction heli to hover and extract immediately via winch."
+            ],
+            "contingencies": {
+              "compromised": "Initiate heavy explosive bombardment; fall back to armored vehicle rendezvous.",
+              "casualty": "Helicopter winch priority evacuation for critical units."
+            },
+            "exfil": {
+              "method": "Heavy Lift Helicopter winch",
+              "rallyPoint": "Helipad Roof Alpha",
+              "rationale": "Direct extraction from the point of assault saves crucial seconds."
+            },
+            "tradeoffs": "Maximum shock value and absolute firepower, but high risk of team casualties and no stealth advantage."
+          }
+        ]
+      }
+    }
+  ]
+}
